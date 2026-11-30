@@ -9,6 +9,9 @@ CFLAGS= -Wall -Werror -Wextra
 AR= ar
 ARFLAGS= rsc
 
+# The name of the printf archive
+PRINTF= printf/libftprintf.a
+
 # List of srcs files
 SRCS=	ft_isalpha.c \
 		ft_isdigit.c \
@@ -57,7 +60,9 @@ SRCS=	ft_isalpha.c \
 		ft_strcpy.c \
 		ft_putbits_fd.c \
 		ft_strncpy.c \
-		ft_strcmp.c\
+		ft_strcmp.c \
+		ft_lstsplit.c \
+		ft_lstfirst.c \
 
 # List of objects files
 OBJS= $(SRCS:.c=.o)
@@ -65,8 +70,12 @@ OBJS= $(SRCS:.c=.o)
 # Compile everything
 all: $(NAME)
 
+# Compile printf
+$(PRINTF): printf
+	@make --silent -C printf
+
 # Compile everything into an archive
-$(NAME): $(OBJS)
+$(NAME): $(OBJS) $(PRINTF)
 	@$(AR) $(ARFLAGS) $(NAME) $(OBJS)
 	@echo "Archive created successfully!"
 
@@ -77,11 +86,13 @@ $(NAME): $(OBJS)
 # Delete all objects files
 clean:
 	@rm -f $(OBJS)
+	@make --silent -C printf clean
 	@echo "Object successfully deleted!"
 
 # Delete all objects files and libft.a
 fclean: clean
 	@rm -f $(NAME)
+	@make --silent -C printf fclean
 	@echo "Archive successfully deleted!"
 
 # Delete all objects files and libft.a, then recompile everything into an archive.

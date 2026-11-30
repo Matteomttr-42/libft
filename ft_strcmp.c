@@ -6,12 +6,13 @@
 /*   By: mamatter <mamatter@student.42angouleme.fr> +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 17:43:37 by mamatter          #+#    #+#             */
-/*   Updated: 2026/11/18 17:47:05 by mamatter         ###   ########.fr       */
+/*   Updated: 2026/11/30 16:43:57 by mamatter         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+/* Compare two strings and return their difference. */
 int	ft_strcmp(const char *s1, const char *s2)
 {
 	int				i;

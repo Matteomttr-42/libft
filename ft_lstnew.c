@@ -6,7 +6,7 @@
 /*   By: mamatter <mamatter@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/24 13:49:28 by mamatter          #+#    #+#             */
-/*   Updated: 2026/11/04 16:34:29 by mamatter         ###   ########.fr       */
+/*   Updated: 2026/11/30 16:23:24 by mamatter         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,7 @@ t_list	*ft_lstnew(void *content)
 	if (!node)
 		return (NULL);
 	node->content = content;
+	node->previous = NULL;
 	node->next = NULL;
 	return (node);
 }

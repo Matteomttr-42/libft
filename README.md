@@ -130,6 +130,19 @@ typedef struct s_list
 | `ft_lstiter` | Applies a function to the content of each node. |
 | `ft_lstmap` | Builds a new list from the results of a function. |
 
+### additional function
+
+| Function | What it does |
+|----------|--------------|
+| `ft_strcat` | Appends a string at the end of another. |
+| `ft_strcpy` | Copies a string into a buffer. |
+| `ft_putbits_fd` | RWrites the binary representation of a character to a file descriptor. |
+| `ft_lstsplit` | Split a string by a delimiter into a linked list. |
+| `ft_strcmp` | Compare two strings and return their difference. |
+| `ft_strncpy` | Copy up to n characters from src to dest. |
+| `ft_lstfirst` | Returns the first node. |
+| `ft_printf` |  [README](printf/README_ft_printf.md) |
+
 ### Technical choices
 
 - No global variables.
