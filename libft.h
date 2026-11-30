@@ -25,6 +25,10 @@ typedef struct s_list
 	struct s_list	*next;
 }	t_list;
 
+/* Constants */
+# define HEX_LOW "0123456789abcdef"
+# define HEX_UP "0123456789ABCDEF"
+
 /* Function of the first part */
 int				ft_isalpha(int c);
 int				ft_isdigit(int c);
@@ -58,10 +62,10 @@ char			**ft_split(char const *s, char c);
 char			*ft_itoa(int n);
 char			*ft_strmapi(char const *s, char (*f)(unsigned int, char));
 void			ft_striteri(char *s, void (*f)(unsigned int, char*));
-void			ft_putchar_fd(char c, int fd);
-void			ft_putstr_fd(char *s, int fd);
-void			ft_putendl_fd(char *s, int fd);
-void			ft_putnbr_fd(int n, int fd);
+int				ft_putchar_fd(char c, int fd);
+int				ft_putstr_fd(char *s, int fd);
+int				ft_putendl_fd(char *s, int fd);
+int				ft_putnbr_fd(int n, int fd);
 
 /* Function of the third part */
 t_list			*ft_lstnew(void *content);
@@ -78,7 +82,10 @@ t_list			*ft_lstmap(t_list *lst, void *(*f)(void *),
 /* optional feature to add personally */
 char			*ft_strcat(char *dest, const char *src);
 char			*ft_strcpy(char *dest, const char *src);
-void			ft_putbits_fd(unsigned char c, int fd);
+int				ft_putunbr_fd(unsigned int n, int fd);
+int				ft_puthexa_fd(unsigned long n, int fd, char *base);
+int				ft_putptr_fd(void *p, int fd);
+int				ft_putbits_fd(unsigned char c, int fd);
 char			*ft_strncpy(char *dest, const char *src, size_t n);
 int				ft_strcmp(const char *s1, const char *s2);
 t_list			*ft_lstsplit(char const *s, char c);

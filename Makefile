@@ -63,6 +63,9 @@ SRCS=	ft_isalpha.c \
 		ft_strcmp.c \
 		ft_lstsplit.c \
 		ft_lstfirst.c \
+		ft_puthexa_fd.c \
+		ft_putptr_fd.c \
+		ft_putunbr_fd.c \
 
 # List of objects files
 OBJS= $(SRCS:.c=.o)

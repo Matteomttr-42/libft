@@ -6,11 +6,11 @@
 /*   By: mamatter <mamatter@student.42angouleme.fr> +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 09:21:59 by mamatter          #+#    #+#             */
-/*   Updated: 2026/11/05 10:11:40 by mamatter         ###   ########.fr       */
+/*   Updated: 2026/11/30 18:01:59 by mamatter         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../ft_printf.h"
+#include "libft.h"
 
 /* Writes an pointer to a file descriptor. */
 int	ft_putptr_fd(void *p, int fd)

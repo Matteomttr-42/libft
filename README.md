@@ -136,7 +136,10 @@ typedef struct s_list
 |----------|--------------|
 | `ft_strcat` | Appends a string at the end of another. |
 | `ft_strcpy` | Copies a string into a buffer. |
-| `ft_putbits_fd` | RWrites the binary representation of a character to a file descriptor. |
+| `ft_putbits_fd` | Writes the binary representation of a character to a file descriptor. |
+| `ft_puthexa_fd` | Writes a hexadecimal to a file descriptor. |
+| `ft_putptr_fd` | WWrites an pointer to a file descriptor. |
+| `ft_putunbr_fd` | Writes an unsigned integer to a file descriptor.  |
 | `ft_lstsplit` | Split a string by a delimiter into a linked list. |
 | `ft_strcmp` | Compare two strings and return their difference. |
 | `ft_strncpy` | Copy up to n characters from src to dest. |

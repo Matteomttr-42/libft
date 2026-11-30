@@ -15,23 +15,9 @@ OBJ_DIR= obj
 
 # List of src files
 SRCS=	$(SRC_DIR)/ft_printf.c \
-		$(SRC_DIR)/ft_putchar_fd.c \
-		$(SRC_DIR)/ft_puthexa_fd.c \
-		$(SRC_DIR)/ft_putnbr_fd.c \
-		$(SRC_DIR)/ft_putstr_fd.c \
-		$(SRC_DIR)/ft_putptr_fd.c \
-		$(SRC_DIR)/ft_strlen.c \
-		$(SRC_DIR)/ft_putunbr_fd.c \
 
 # List of obj files
 OBJS=	$(OBJ_DIR)/ft_printf.o \
-		$(OBJ_DIR)/ft_putchar_fd.o \
-		$(OBJ_DIR)/ft_puthexa_fd.o \
-		$(OBJ_DIR)/ft_putnbr_fd.o \
-		$(OBJ_DIR)/ft_putstr_fd.o \
-		$(OBJ_DIR)/ft_putptr_fd.o \
-		$(OBJ_DIR)/ft_strlen.o \
-		$(OBJ_DIR)/ft_putunbr_fd.o \
 
 # Compile everything
 all: $(NAME)
