@@ -144,7 +144,7 @@ typedef struct s_list
 | `ft_strcmp` | Compare two strings and return their difference. |
 | `ft_strncpy` | Copy up to n characters from src to dest. |
 | `ft_lstfirst` | Returns the first node. |
-| `ft_printf` |  [README](printf/README_ft_printf.md) |
+| `ft_dprintf` | ft_dprintf is a re-implementation of the C standard library function dprintf. |
 
 ### Technical choices
 

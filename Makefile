@@ -1,19 +1,19 @@
-# The name of the libft archive
-NAME= libft.a
+# Name of the libft archive
+NAME = libft.a
 
 # Compiler + flags for executable
-CC= cc
-CFLAGS= -Wall -Werror -Wextra
+CC = cc
+CFLAGS = -Wall -Wextra -Werror
 
 # Compiler + flags for archive
-AR= ar
-ARFLAGS= rsc
+AR = ar
+ARFLAGS = rcs
 
-# The name of the printf archive
-PRINTF= printf/libftprintf.a
+# Name of the dprintf archive
+PRINTF = dprintf/libftdprintf.a
 
-# List of srcs files
-SRCS=	ft_isalpha.c \
+# Source files
+SRCS =	ft_isalpha.c \
 		ft_isdigit.c \
 		ft_isalnum.c \
 		ft_isascii.c \
@@ -65,40 +65,46 @@ SRCS=	ft_isalpha.c \
 		ft_lstfirst.c \
 		ft_puthexa_fd.c \
 		ft_putptr_fd.c \
-		ft_putunbr_fd.c \
+		ft_putunbr_fd.c
 
-# List of objects files
-OBJS= $(SRCS:.c=.o)
+# Object files
+OBJS = $(SRCS:.c=.o)
+
+# Colors
+GREEN = \033[0;32m
+YELLOW = \033[0;33m
+RED = \033[0;31m
+RESET = \033[0m
 
 # Compile everything
 all: $(NAME)
 
-# Compile printf
-$(PRINTF): printf
-	@make --silent -C printf
+# Compile dprintf
+$(PRINTF):
+	@$(MAKE) --silent -C dprintf
 
-# Compile everything into an archive
+# Create archive
 $(NAME): $(OBJS) $(PRINTF)
 	@$(AR) $(ARFLAGS) $(NAME) $(OBJS)
-	@echo "Archive created successfully!"
+	@echo "$(GREEN)Archive created successfully!$(RESET)"
 
-# Converts srcs files to object files
+# Compile source files
 %.o: %.c
 	@$(CC) $(CFLAGS) -c $< -o $@
 
-# Delete all objects files
+# Delete object files
 clean:
 	@rm -f $(OBJS)
-	@make --silent -C printf clean
-	@echo "Object successfully deleted!"
+	@$(MAKE) --silent -C dprintf clean
+	@echo "$(YELLOW)Objects successfully deleted!$(RESET)"
 
-# Delete all objects files and libft.a
+# Delete objects and archive
 fclean: clean
 	@rm -f $(NAME)
-	@make --silent -C printf fclean
-	@echo "Archive successfully deleted!"
+	@$(MAKE) --silent -C dprintf fclean
+	@echo "$(RED)Archive successfully deleted!$(RESET)"
 
-# Delete all objects files and libft.a, then recompile everything into an archive.
+# Rebuild everything
 re: fclean all
 
 .PHONY: all clean fclean re
